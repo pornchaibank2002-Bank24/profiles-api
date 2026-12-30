@@ -1,0 +1,16 @@
+{
+  "name": "profiles-api",
+  "version": "1.0.0",
+  "description": "Express server for John's profile API",
+  "main": "app.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node app.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
